@@ -71,38 +71,6 @@ Mandisa-Portfolio/
 └── README.md
 ```
 
-## 🎯 My Interests
-
-- Artificial Intelligence & Machine Learning
-- Data Science & Analytics
-- Geographic Information Systems
-- Software and Web Development
-- Graphic Design & Digital Creativity
-- Gaming & Esports
-- Athletics & Ultimate Frisbee
-
-## 🌱 Currently Learning
-
-I'm continuously developing my programming, problem-solving and software development skills while exploring new technologies and building practical projects.
-
-## 🔮 Future Improvements
-
-- Add more projects to my portfolio.
-- Improve responsive design for mobile devices.
-- Introduce animations and interactive elements.
-- Expand the projects and skills sections.
-- Continue refining the user experience.
-
-## 📬 Let's Connect!
-
-I'm always interested in learning, collaborating and connecting with people in technology and creative spaces.
-
-- **GitHub:** [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-- **LinkedIn:** [My LinkedIn](YOUR-LINKEDIN-URL)
-- **Email:** YOUR-EMAIL-ADDRESS
-
----
-
 <div align="center">
 
 ### 💜 Thanks for visiting my portfolio!
