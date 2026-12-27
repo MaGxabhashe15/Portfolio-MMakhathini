@@ -17,11 +17,11 @@
 
 ## 🌸 About Me
 
-Hello! I'm Mandisa, a Computer Science and GIS graduate with an interest in technology, software development and creative problem-solving.
+Hello! I'm Mandisa, a Computer Science and Biochemistry graduate with an interest in technology, software development and creative problem-solving.
 
-I'm passionate about exploring how technology can be used to solve real-world problems. My interests include Artificial Intelligence, Machine Learning, Data Science, Geographic Information Systems (GIS) and web development.
+I'm passionate about exploring how technology can be used to solve real-world problems. My interests include Artificial Intelligence, Machine Learning, Data Science, Robotics and web development.
 
-Beyond technology, I enjoy graphic design, gaming, esports, athletics and ultimate frisbee.
+Beyond technology, I enjoy graphic design, research, esports, dancesports and reading.
 
 This portfolio is a space where I showcase my projects, skills, academic journey and continued growth as a developer.
 
