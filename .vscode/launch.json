@@ -1,0 +1,10 @@
+{    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "editor-browser",
+            "request": "launch",
+            "name": "Open index.html",
+            "url": "file:///c%3A/Users/Mandy/Downloads/Coding%20Apps/Portfolio%20MMakhathini/index.html"
+        }
+    ]
+}
